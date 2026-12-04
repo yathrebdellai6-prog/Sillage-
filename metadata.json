@@ -1,0 +1,8 @@
+{
+  "name": "SILLAGE",
+  "description": "Conseiller de parfums intelligent qui apprend vos goûts et élimine automatiquement tout parfum contenant vos allergènes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
