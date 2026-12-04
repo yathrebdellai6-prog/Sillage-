@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // INDISPENSABLE POUR GITHUB PAGES : indique le sous-dossier du dépôt
+    base: '/Sillage-/', 
+    
     plugins: [
       react(),
       tailwindcss(),
